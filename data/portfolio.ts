@@ -33,7 +33,7 @@ export const projects: Project[] = [
     repo: "https://github.com/PavithraGobi/career-copilot", live: "https://career-copilot-five-lyart.vercel.app/", note: "Backend may take ~30–60s to wake up." },
   { name: "CyberShield Tanglish", image: "cybershield.png",
     problem: "Toxic comments written in Tanglish are hard to flag and harder to explain.",
-    built: "An explainable toxicity dashboard with categories, TF-IDF and scikit-learn models, lexicons and human review. Reached up to 0.933 F1 in evaluation; this is not a production measure.",
+    built: "An explainable toxicity dashboard with categories, TF-IDF and scikit-learn models, lexicons and human review.",
     stack: ["Python", "scikit-learn", "TF-IDF", "NLP"],
     proves: "I evaluate models and keep a human in the decision.",
     challenge: "A public Tanglish dataset had only one yes/no label, which could not honestly produce five categories, so I did not merge it into training.",

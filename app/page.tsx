@@ -63,9 +63,8 @@ export default async function Home() {
           </figure>
         </section>
 
-        <div className="bento md:grid-cols-3">
+        <div className="bento md:grid-cols-2">
           <p><Count to={projects.filter((p) => p.live).length} />live projects</p>
-          <p><Count to={0.933} decimals={3} />best F1 in CyberShield evaluation, not a production measure</p>
           <p><Count to={experience.length} />internships</p>
         </div>
 
