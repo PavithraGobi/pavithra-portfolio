@@ -63,8 +63,9 @@ export default async function Home() {
           </figure>
         </section>
 
-        <div className="bento md:grid-cols-2">
+        <div className="bento md:grid-cols-3">
           <p><Count to={projects.filter((p) => p.live).length} />live projects</p>
+          <p><Count to={0.933} decimals={3} />best F1 in CyberShield evaluation, not a production measure</p>
           <p><Count to={experience.length} />internships</p>
         </div>
 
@@ -88,6 +89,7 @@ export default async function Home() {
                     <CaseStudy name={p.name}>
                       <p className="mt-3"><strong>Problem: </strong>{p.problem}</p>
                       <p><strong>What I built: </strong>{p.built}</p>
+                      {p.challenge && <p><strong>Challenge and fix: </strong>{p.challenge}</p>}
                       <p><strong>Tech: </strong>{p.stack.join(", ")}</p>
                       <p className="accent"><strong>What this proves: </strong>{p.proves}</p>
                     </CaseStudy>

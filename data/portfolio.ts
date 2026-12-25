@@ -13,7 +13,7 @@ export const site = {
 
 export type Project = {
   name: string; image: string; problem: string; built: string; proves: string;
-  stack: string[]; repo?: string; live?: string; note?: string; liveLabel?: string;
+  stack: string[]; repo?: string; live?: string; note?: string; liveLabel?: string; challenge?: string;
 };
 
 export const projects: Project[] = [
@@ -46,14 +46,14 @@ export const projects: Project[] = [
 ];
 
 export const skills: Record<string, string> = {
-  Frontend: "Next.js, React, TypeScript, Tailwind CSS",
+  Frontend: "Next.js, React, TypeScript, Tailwind CSS, Flutter",
   "Design and UX": "Responsive UI, Dark UI, Framer Motion, Accessibility basics, Lucide icons",
-  Backend: "Python, REST APIs",
-  "AI/ML": "NLP, Text classification, Gemini API",
-  "Data and tools": "Supabase, Git, GitHub",
+  Backend: "Python, FastAPI, PHP, REST APIs",
+  "AI/ML": "RAG, embeddings, pgvector, NLP, Text classification, scikit-learn, TF-IDF, Gemini API",
+  "Data and tools": "Supabase, MySQL, Git, GitHub",
   Deployment: "Vercel, Netlify, Streamlit",
 };
-export const topSkills = [["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion", "Python"], ["REST APIs", "NLP", "Gemini API", "Supabase", "Vercel"]];
+export const topSkills = [["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion", "Python", "FastAPI"], ["RAG", "pgvector", "scikit-learn", "NLP", "Gemini API", "Supabase", "Vercel"]];
 
 export const experience = [
   { org: "Askan Technologies", role: "AI/ML Intern", when: "Jun – Jul 2026", text: "Studied neural networks, LLMs, RAG and AI safety. Practised structured prompt engineering and analysed LLM risks such as hallucinations, prompt injection, jailbreaks and PII leakage, along with guardrail design." },
