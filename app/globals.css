@@ -105,3 +105,4 @@ main h2::after { content: ""; display: block; width: 5rem; height: 2px; backgrou
 .toast { position: fixed; bottom: 1.25rem; left: 50%; translate: -50% 0; z-index: 40; background: var(--panel); border: 1px solid var(--accent); border-radius: .4rem; padding: .6rem 1rem; }
 .ok { color: var(--accent); }
 .bad { color: #ffb4a8; }
+.wave { display: none; } 
