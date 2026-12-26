@@ -45,6 +45,11 @@ export const projects: Project[] = [
     stack: ["Flutter", "Supabase"],
     proves: "I can ship mobile features around permissions and real workflows.",
     live: "https://wec-notice.netlify.app/", liveLabel: "Live (college sign-in required)" },
+  { name: "Workforce Attendance & Salary Management", image: "workforce.png",
+    problem: "A manpower contractor at a steel furnace needs daily attendance, overtime, salary and expense approvals in one place.",
+    built: "A mobile-first web app with daily attendance and overtime, monthly salary calculation, month locking, wallet-based expense approvals, PDF reports and role-based access for Admin, Manager and Finance.",
+    stack: ["HTML", "CSS", "JavaScript", "Next.js", "Supabase", "PostgreSQL", "Row Level Security", "Google OAuth", "PWA"],
+    proves: "I can turn a business workflow into a role-based web app." },
 ];
 
 export const skills: Record<string, string> = {
